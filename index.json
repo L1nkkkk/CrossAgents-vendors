@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-02T07:16:50.843Z",
+  "generated_at": "2026-12-02T08:07:36.691Z",
   "vendors": [
     {
       "name": "qoder-cn",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "display_name": "Qoder CN",
-      "description": "Qoder CLI 中国站配置基线与热修补（网关域名 gateway.qoder.com.cn、探测路径与模型配置）",
+      "description": "Qoder CLI 中国站热修补：优先直调 qoderclicn 原生可执行文件（规避 Windows qodercn.cmd/PowerShell 吞掉 --settings JSON 引号）并修正网关域名 gateway.qoder.com.cn",
       "kind": "overlay",
       "min_hub_version": "0.3.26",
       "files": [
         {
           "path": "plugin.toml",
           "url": "vendors/qoder-cn/plugin.toml",
-          "sha256": "f4c6b1c13aaf45a164bdda1563d996688d61ef1ab330ab3c98f0286b9fd93e1a"
+          "sha256": "27c21bf49c1d6d012a911d2dc82c19b9ad3c46f9104f3200873e94d5f9849c7e"
         }
       ]
     }
