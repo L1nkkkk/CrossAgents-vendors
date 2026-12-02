@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "generated_at": "2026-12-02T07:16:50.843Z",
+  "vendors": [
+    {
+      "name": "qoder-cn",
+      "version": "1.0.0",
+      "display_name": "Qoder CN",
+      "description": "Qoder CLI 中国站配置基线与热修补（网关域名 gateway.qoder.com.cn、探测路径与模型配置）",
+      "kind": "overlay",
+      "min_hub_version": "0.3.26",
+      "files": [
+        {
+          "path": "plugin.toml",
+          "url": "vendors/qoder-cn/plugin.toml",
+          "sha256": "f4c6b1c13aaf45a164bdda1563d996688d61ef1ab330ab3c98f0286b9fd93e1a"
+        }
+      ]
+    }
+  ]
+}

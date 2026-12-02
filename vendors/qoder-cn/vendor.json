@@ -1,0 +1,7 @@
+{
+  "version": "1.0.0",
+  "display_name": "Qoder CN",
+  "description": "Qoder CLI 中国站配置基线与热修补（网关域名 gateway.qoder.com.cn、探测路径与模型配置）",
+  "kind": "overlay",
+  "min_hub_version": "0.3.26"
+}

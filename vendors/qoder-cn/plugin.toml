@@ -1,0 +1,46 @@
+# Qoder CLI CN official hot-patch overlay.
+name = "qoder-cn"
+display_name = "Qoder CN"
+icon = "qoder"
+driver = "qoder-native"
+region = "china"
+api_host = "gateway.qoder.com.cn"
+unverified_when_empty = true
+allowed_drivers = ["qoder-native"]
+
+[models]
+fallback = ["auto"]
+efforts = ["none", "low", "medium", "high", "xhigh", "max"]
+
+[locate]
+env = "QODERCN_CLI"
+commands = ["qodercn", "qoderclicn"]
+shim = "node-script"
+version = ["--version"]
+
+[locate.paths]
+windows = [
+    "~/.local/bin/qodercn.exe",
+    "~/.local/bin/qoderclicn.exe",
+    "~/.qoder-cn/bin/qodercn/qodercn.exe",
+    "~/.qoder-cn/bin/qoderclicn/qoderclicn.exe",
+]
+linux = ["~/.local/bin/qodercn", "~/.local/bin/qoderclicn"]
+macos = [
+    "~/.local/bin/qodercn",
+    "~/.local/bin/qoderclicn",
+    "/opt/homebrew/bin/qodercn",
+    "/opt/homebrew/bin/qoderclicn",
+    "/usr/local/bin/qodercn",
+    "/usr/local/bin/qoderclicn",
+]
+
+[install]
+label = "Qoder CN"
+hint = "irm https://static.qoder.com.cn/qoder-cli-cn/install.ps1 | iex"
+login = "Use Qoder CN browser sign-in on the execution machine"
+docs = "https://docs.qoder.cn/cli/installation"
+
+[rules]
+files = ["AGENTS.md"]
+requires_project_setting_source = true
