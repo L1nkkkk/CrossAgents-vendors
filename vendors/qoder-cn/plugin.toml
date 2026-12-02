@@ -1,22 +1,24 @@
 # Qoder CLI CN official hot-patch overlay.
+# Qoder CLI 1.1.103 removed stream-json SDK control mode (`sdk_worker_removed`) and rejects
+# `--permission-prompt-tool stdio` with `--input-format stream-json`. Run over ACP v1
+# (`qoderclicn --acp`), which supports streaming, modes (`yolo`), model selection, MCP, and images.
+# `[models]` is intentionally omitted so built-in fallback models are inherited without pinning
+# and `qoderclicn --list-models` continues to populate live account models.
 name = "qoder-cn"
 display_name = "Qoder CN"
 icon = "qoder"
-driver = "qoder-native"
+protocol = "acp"
+driver = "acp-generic"
+command = ["qoderclicn", "--acp"]
 region = "china"
 api_host = "gateway.qoder.com.cn"
-unverified_when_empty = true
-allowed_drivers = ["qoder-native"]
-
-[models]
-fallback = ["auto"]
-efforts = ["none", "low", "medium", "high", "xhigh", "max"]
+verified = ["1.1"]
+allowed_drivers = ["acp-generic", "qoder-native"]
 
 [locate]
 env = "QODERCN_CLI"
 # Prefer the direct CLI binary (`qoderclicn`) over the interactive dispatcher (`qodercn.cmd`
-# -> `qodercn-dispatcher.ps1`), which strips double quotes from `--settings '{"disableAllHooks":true}'`
-# on Windows.
+# -> `qodercn-dispatcher.ps1`), which strips double quotes on Windows.
 commands = ["qoderclicn", "qodercn"]
 shim = "node-script"
 version = ["--version"]

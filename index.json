@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "generated_at": "2026-12-02T08:07:36.691Z",
+  "generated_at": "2026-12-02T08:51:07.478Z",
   "vendors": [
     {
       "name": "qoder-cn",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "display_name": "Qoder CN",
-      "description": "Qoder CLI 中国站热修补：优先直调 qoderclicn 原生可执行文件（规避 Windows qodercn.cmd/PowerShell 吞掉 --settings JSON 引号）并修正网关域名 gateway.qoder.com.cn",
+      "description": "Qoder CLI 中国站热修补：适配 1.1.103 改走 ACP v1（qoderclicn --acp，规避 1.1.103 移除 stream-json 控制协议），不锁定模型列表以保留账号动态模型发现",
       "kind": "overlay",
       "min_hub_version": "0.3.26",
       "files": [
         {
           "path": "plugin.toml",
           "url": "vendors/qoder-cn/plugin.toml",
-          "sha256": "27c21bf49c1d6d012a911d2dc82c19b9ad3c46f9104f3200873e94d5f9849c7e"
+          "sha256": "58945e99a373e8467c3e75c890755735678559269c8407bb0dceff55eac3264d"
         }
       ]
     }

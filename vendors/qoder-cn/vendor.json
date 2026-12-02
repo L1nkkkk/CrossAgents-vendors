@@ -1,7 +1,7 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "display_name": "Qoder CN",
-  "description": "Qoder CLI 中国站热修补：优先直调 qoderclicn 原生可执行文件（规避 Windows qodercn.cmd/PowerShell 吞掉 --settings JSON 引号）并修正网关域名 gateway.qoder.com.cn",
+  "description": "Qoder CLI 中国站热修补：适配 1.1.103 改走 ACP v1（qoderclicn --acp，规避 1.1.103 移除 stream-json 控制协议），不锁定模型列表以保留账号动态模型发现",
   "kind": "overlay",
   "min_hub_version": "0.3.26"
 }
